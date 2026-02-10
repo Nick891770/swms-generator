@@ -1,0 +1,165 @@
+{
+  "company": {
+    "name": "Your Company Name Pty Ltd",
+    "shortName": "Your Company",
+    "tagline": "ELECTRICAL SERVICES",
+    "abn": "XX XXX XXX XXX",
+    "contractorLicence": "XXXXX",
+    "location": "Queensland, Australia",
+    "address": {
+      "unit": "1",
+      "street": "123 Example Street",
+      "suburb": "Brisbane",
+      "state": "QLD",
+      "postcode": "4000",
+      "full": "1/123 Example Street, Brisbane QLD 4000"
+    },
+    "contact": {
+      "phone": "0400 000 000",
+      "email": "info@example.com"
+    }
+  },
+  "colors": {
+    "primary": {
+      "black": "#1D1D1B",
+      "blue": "#5DADE2",
+      "blueDark": "#2874A6",
+      "blueLight": "#85C1E9"
+    },
+    "gradients": {
+      "iconBlue": {
+        "start": "#2874A6",
+        "end": "#85C1E9"
+      }
+    },
+    "text": {
+      "heading": "#1D1D1B",
+      "body": "#333333",
+      "accent": "#5DADE2",
+      "muted": "#666666"
+    },
+    "background": {
+      "white": "#FFFFFF",
+      "light": "#F8F9FA"
+    },
+    "borders": {
+      "light": "#E5E5E5",
+      "medium": "#CCCCCC"
+    }
+  },
+  "fonts": {
+    "heading": {
+      "family": "Arial Black, Helvetica Neue, sans-serif",
+      "weight": "900"
+    },
+    "tagline": {
+      "family": "Arial, Helvetica, sans-serif",
+      "weight": "400",
+      "letterSpacing": "0.3em"
+    },
+    "body": {
+      "family": "Arial, Helvetica, sans-serif",
+      "weight": "400"
+    }
+  },
+  "assets": {
+    "logo": {
+      "standard": "logo.jpg",
+      "path": "./logo.jpg",
+      "description": "Company logo (place your logo.jpg in the project root)",
+      "scale": 0.025
+    }
+  },
+  "documents": {
+    "pageFormat": "A4",
+    "pageSize": {
+      "width": 595.28,
+      "height": 841.89
+    },
+    "margins": {
+      "top": 40,
+      "bottom": 40,
+      "left": 40,
+      "right": 40
+    }
+  },
+  "forms": {
+    "header": {
+      "layout": "logo-left-title-right",
+      "logo": {
+        "position": "left",
+        "scale": 0.025
+      },
+      "title": {
+        "style": "uppercase",
+        "fontSize": 24,
+        "fontWeight": "bold",
+        "color": "#1D1D1B"
+      },
+      "subtitle": {
+        "fontSize": 11,
+        "color": "#666666",
+        "format": "Month/Year: {month} {year}"
+      },
+      "separator": {
+        "show": true,
+        "color": "#E5E5E5",
+        "thickness": 1
+      }
+    },
+    "sectionHeaders": {
+      "style": "uppercase",
+      "fontSize": 12,
+      "fontWeight": "bold",
+      "color": "#2874A6",
+      "marginTop": 20,
+      "marginBottom": 15
+    },
+    "labels": {
+      "fontSize": 10,
+      "fontWeight": "normal",
+      "color": "#1D1D1B"
+    },
+    "fields": {
+      "height": 18,
+      "borderWidth": 1,
+      "borderColor": "#CCCCCC",
+      "backgroundColor": "#FFFFFF",
+      "fontSize": 10
+    },
+    "textAreas": {
+      "minHeight": 60,
+      "borderWidth": 1,
+      "borderColor": "#CCCCCC",
+      "backgroundColor": "#FFFFFF"
+    },
+    "tables": {
+      "headerFontSize": 10,
+      "headerFontWeight": "bold",
+      "rowHeight": 22,
+      "rowSpacing": 4
+    },
+    "lists": {
+      "numbered": {
+        "titleFontSize": 10,
+        "titleFontWeight": "bold",
+        "titleColor": "#1D1D1B",
+        "itemFontSize": 9,
+        "itemColor": "#1D1D1B",
+        "bulletIndent": 15,
+        "itemSpacing": 13
+      }
+    },
+    "footer": {
+      "fontSize": 8,
+      "color": "#666666",
+      "format": "{companyName} | Licence: {licence} | Generated: {date}",
+      "pageNumbers": {
+        "show": true,
+        "format": "Page {current} of {total}",
+        "position": "right"
+      },
+      "marginBottom": 25
+    }
+  }
+}

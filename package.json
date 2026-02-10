@@ -1,0 +1,16 @@
+{
+  "name": "swms-generator",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Generates professional, branded SWMS (Safe Work Method Statement) PDF documents for high-risk construction work in Australia",
+  "main": "generate.js",
+  "scripts": {
+    "generate": "node generate.js all",
+    "generate:sign-on": "node generate.js sign-on",
+    "generate:plant": "node generate.js plant",
+    "generate:heights": "node generate.js heights"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1"
+  }
+}
